@@ -1,0 +1,16 @@
+.navbar {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+}
+
+.col-sm {
+  .card border-0 {
+    width: 20rem;
+  }
+}
